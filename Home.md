@@ -12,8 +12,8 @@
       - Example: ```Profile.Corruption:Once(function() end) ```
   - ``` .ListenToRelease() ``` [NOT SET, USE REQUIRES SET] 
       - Example: ```Profile.ListenToRelease:Once(function() end) ```
-  - ``` .ListenToPurge() ``` [NOT SET, USE REQUIRES SET] 
-      - Example: ```Profile.ListenToPurge:Once(function() end) ```
+  - ``` .Purged() ``` [NOT SET, USE REQUIRES SET] 
+      - Example: ```Profile.Purged:Once(function() end) ```
 * Metadata: Metadata
   - *Documentation below.
 ## Metadata
