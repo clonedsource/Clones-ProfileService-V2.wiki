@@ -70,3 +70,24 @@ Example: ``` ProfileService:Initialize({StoreName = "ExampleStore", Version = 0,
   - Method fires a signal within the profile of the player if it exists, this signal is known as ``` .ListenToPurge() ```, look at documentation under 'Profile' class.
 
 Example: ``` ProfileService:Purge(Player) ```
+
+***
+## Manipulating Data when ReadDataAccess is not null.
+
+### When creating new indexes
+you can do the following: ``` Profile.Data[Index] = Data ```
+this will still make a new object of the data type given when possible.
+### When editing indexes
+you can do the following: 
+
+```Profile.Data("Set", Index, Data)```
+
+* This will set the value of the index.
+
+```Profile.Data("Set", Index, "__REMOVE__")```
+
+* This will destroy the index from the read folder and set the index in data to nil.
+
+```Profile.Data("Increment", Index, Data)```
+
+* This will increment the value of the index.
