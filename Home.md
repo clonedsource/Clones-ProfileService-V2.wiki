@@ -71,6 +71,13 @@ Example: ``` ProfileService:Initialize({StoreName = "ExampleStore", Version = 0,
 
 Example: ``` ProfileService:Purge(Player) ```
 
+
+
+### TryLoad
+``` ProfileService.TryLoad(Player: Player) ```
+  - If data doesn't load the first time around.
+
+
 ***
 ## Manipulating Data when ReadDataAccess is not null.
 
@@ -91,3 +98,7 @@ you can do the following:
 ```Profile.Data("Increment", Index, Data)```
 
 * This will increment the value of the index.
+
+### NOTES
+* You can still edit Data the normal way.
+* You can edit the read directory externally from the profileservice script, no scripts will break, but whatever you do MIGHT mess with the datastores and may caused undesirable results, beware.
